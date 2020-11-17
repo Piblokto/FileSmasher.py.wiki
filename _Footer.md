@@ -1,0 +1,1 @@
+FileSmasher.py is written in Python under the [MIT License](https://github.com/Piblokto/FileSmasher.py/blob/main/LICENSE)
