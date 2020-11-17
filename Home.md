@@ -1,1 +1,1 @@
-Welcome to the FileSmasher.py wiki!
+**Welcome to the Official Documentation for FileSmasher.py**
