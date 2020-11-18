@@ -17,3 +17,11 @@ For any *nix systems, please check your package manager.
 Once you've installed and set up Python for your machine, you can check the version by typing
 ``` python3 --VV ```
 into your terminal
+
+**Install any required dependencies**
+
+This program only requires the python wget library, so you can simply just install that. 
+However for future-proofing and simplicity, it's advised that you install from the ``` requirements.txt``` file.
+
+This can be done by running the command
+```pip install -r requirements.txt```
