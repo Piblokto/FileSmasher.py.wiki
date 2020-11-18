@@ -25,3 +25,7 @@ However for future-proofing and simplicity, it's advised that you install from t
 
 This can be done by running the command
 ```pip install -r requirements.txt```
+
+**Edit the config file**
+
+You can find information on such [here](https://github.com/Piblokto/FileSmasher.py/wiki/Config-File).
